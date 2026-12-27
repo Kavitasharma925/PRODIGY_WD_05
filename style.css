@@ -1,0 +1,56 @@
+/* Simple page styling */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      color: #183153;
+      background: linear-gradient(135deg, #949799, #dff4ff);
+    }
+    .weather-app {
+      width: min(420px, 92%);
+      padding: 24px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 12px 30px rgba(24, 49, 83, 0.18);
+      text-align: center;
+    }
+    h1 { margin: 0 0 18px; }
+    .search { display: flex; gap: 8px; }
+    input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #a9c2d8;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+    button {
+      padding: 12px 14px;
+      border: 0;
+      border-radius: 10px;
+      cursor: pointer;
+      color: white;
+      background: #287bb5;
+      font-weight: bold;
+    }
+    button:hover { background: #1d668f; }
+    .location-button { width: 100%; margin-top: 10px; background: #5a8fa8; }
+    #status { min-height: 20px; margin: 14px 0; }
+    .weather { display: none; }
+    #icon { font-size: 62px; }
+    #temperature { margin: 8px 0 2px; font-size: 48px; }
+    #condition { font-size: 18px; }
+    .details {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 18px;
+    }
+    .detail {
+      padding: 10px 4px;
+      border-radius: 10px;
+      background: #edf7fc;
+    }
+  
